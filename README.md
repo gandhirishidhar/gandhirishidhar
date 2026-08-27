@@ -1,17 +1,17 @@
 # 👋 Hi, I’m Rishi Dhar Gandhi  
 
-🎓 **PhD Scholar at IIT Madras** | Passionate about Data, AI & Engineering  
-💻 Currently learning and building in **SQL, MySQL, Python, MATLAB**  
-📊 Exploring **Data Science, Backend Systems, Nanofluids & Energy Applications**  
-🚀 Goal: Apply my skills to impactful real-world problems and secure strong roles in tech/data  
+ **PhD Scholar at IIT Madras** | Passionate about Data, AI & Engineering  
+ Currently learning and building in **SQL, MySQL, Python, MATLAB**  
+ Exploring **Data Science, Backend Systems, Nanofluids & Energy Applications**  
+ Goal: Apply my skills to impactful real-world problems and secure strong roles in tech/data  
 
 ---
 
-## 🛠️ Tech Stack
-- 💾 Databases: MySQL, SQL  
-- 📊 Data Analysis: Python (Pandas, NumPy, Matplotlib), MATLAB  
-- 🔬 Research: Nanofluids, Simulation, Energy Systems  
-- 🌐 Tools: Git, GitHub, Jupyter, MySQL Workbench  
+##  Tech Stack
+-  Databases: MySQL, SQL  
+-  Data Analysis: Python (Pandas, NumPy, Matplotlib), MATLAB  
+-  Research: Nanofluids, Simulation, Energy Systems  
+-  Tools: Git, GitHub, Jupyter, MySQL Workbench  
 
 ---
 
@@ -23,7 +23,7 @@
 
 ---
 
-## 🏆 Certificates
+##  Certificates
 - HackerRank SQL (Basic/Intermediate)  
 - Oracle Dev Gym: Databases for Developers  
 - Coursera (IBM/UC Davis) SQL for Data Science (via Financial Aid)  
